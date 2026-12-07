@@ -1,7 +1,6 @@
+.DS_Store
 models/*
-example/example_weights.pth
-data/MAR20/*
-bin
-include
-lib
-__pycache__
+data/MAR20/*/*
+venv/*
+!venv/src/*
+__pychache__
