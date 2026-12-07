@@ -1,6 +1,5 @@
 .DS_Store
 models/*
 data/MAR20/*/*
-venv/*
-!venv/src/*
-__pychache__
+venv/
+__pycache__
